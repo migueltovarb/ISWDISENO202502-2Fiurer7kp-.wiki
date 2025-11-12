@@ -1,0 +1,1 @@
+Los siguientes bocetos representan las pantallas clave del sistema.
