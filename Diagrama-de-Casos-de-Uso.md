@@ -1,4 +1,7 @@
-Este diagrama representa las principales interacciones entre los actores del sistema (participante, ponente, administrador) y las funcionalidades del sistema.
+# Diagrama de Casos de Uso
 
-```html
-<img src="https://github.com/tuusuario/tuRepositorio/assets/diagrama_casos.png" width="600"/>
+![Diagrama de casos de uso](Diagrama%20de%20casos%20de%20uso.png)
+
+## Descripción
+- Actores: Participante, Coordinador, Instructor, Administrador.
+- Casos: buscar/filtrar/ver detalle, inscribirse, pagar, crear/editar/publicar eventos, gestionar cupos/sesiones/materiales, registrar asistencia, emitir certificados, notificar, reportes.
