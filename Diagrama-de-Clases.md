@@ -1,14 +1,9 @@
-El siguiente diagrama muestra la estructura interna del sistema, las clases principales y sus relaciones.
+# Diagrama de Clases
 
-```html
-<img src="https://github.com/tuusuario/tuRepositorio/assets/diagrama_clases.png" width="600"/>
+![Diagrama de clases (autor)](Diagrama%20de%20clases.png)
 
-Usuario (atributos: nombre, correo, rol, contraseña)
+![Diagrama de clases (refinado)](diagrama_de_clases.png)
 
-Taller (tema, fecha, ponente, cupo, precio)
-
-Inscripción (participante, taller, fecha)
-
-Pago (monto, método, estado)
-
-Certificado (id, nombreParticipante, taller)
+## Descripción
+- Representa entidades principales: Usuario/Participante, Taller/Evento, Inscripción, Pago, Certificado, Material.
+- Incluye relaciones y responsabilidades por capa para Talleres/Seminarios.
