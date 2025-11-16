@@ -1,16 +1,6 @@
-Representa el flujo de mensajes entre objetos durante la inscripción en un taller.
+# Diagrama de Secuencia
 
-```html
-<img src="https://github.com/tuusuario/tuRepositorio/assets/diagrama_secuencia.png" width="600"/>
+![Diagrama de secuencia](Diagrama%20de%20secuencia.png)
 
-Secuencia:
-
-El participante solicita la inscripción.
-
-El sistema valida cupos disponibles.
-
-Se genera la transacción de pago.
-
-Se confirma la inscripción y se notifica al usuario.
-
-El sistema registra la información en la base de datos.
+## Descripción
+- Flujo de mensajes durante la inscripción: solicitud, validación de cupos, pago, confirmación y registro.
